@@ -1,0 +1,29 @@
+﻿@model List<Filmovi>
+
+	<h1>Lista Filmova: </h1>
+
+	<table border="1">
+		<tr>
+			<th>Id</th>
+			<th>Naziv Filma</th>
+			<th>Zanr</th>
+			<th>Duzina trajanja (h)</th>
+			<th>Autor</th>
+		</tr>
+		@foreach(var film in Model) {
+			<tr>
+			<td>@film.Id</td>
+			<td>@film.NazivFilma</td>
+			<td>@film.Zanr</td>
+			<td>@film.DuzinaTrajanja</td>
+			<td>@film.Autor</td>
+			</tr>
+		}
+	</table>
+
+<style>
+	th, td{
+		text-align:center;
+		border:1px solid black;
+	}
+</style>
